@@ -45,6 +45,7 @@
 - Spring boot JPA
 - QueryDSL
 - H2 Hibernate (Local ver.)
+- Postman
 - AWS
   - AWS EC2
   - AWS S3
