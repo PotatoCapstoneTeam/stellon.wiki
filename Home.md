@@ -1,3 +1,93 @@
-# 프로젝트 개요도
+# TopGun (가칭)
 
-##
+## 개요
+
+웹 기반 게임으로 방향을 정했으며 최대 4 VS 4 까지 가능한 데스매치 슈팅 게임입니다. 웹 게임인 만큼 접근성을 쉽게 하기 위해 간단한 회원가입만 마치면 누구나 즐길 수 있는 게임을 기획했습니다.
+
+## 역할 분담
+
+### Client
+
+- 김효성
+- 임송재
+
+### Server
+
+- 박청조
+- 박현호
+
+### Game
+
+- 안호빈
+
+### Design
+
+- 한진선 (시각정보디자인학과 19학번)
+
+## 기술 스택
+
+### Common
+
+- NX: monorepo 관리 툴
+
+### Client & Game
+
+- Node.js
+- Typescript
+- React
+- Framer
+- Phaser: Game Engine
+
+### Server
+
+- Spring boot JPA
+- QueryDSL
+- H2 Hibernate (Local ver.)
+- AWS
+  - AWS EC2
+  - AWS S3
+  - AWS RDS
+
+## 화면 구성
+
+### 시작
+
+- 회원가입
+- 로그인
+- 동적 배경화면
+
+### 로비
+
+- 접속자 목록
+- 공개 채팅방
+- 내 정보 (전적, 기체 선택)
+- 빠른 시작
+- 방 만들기
+- 방 리스트
+- 도움말
+- 환경설정
+
+### 대기방
+
+공통
+
+- 다른 유저 정보
+- 나가기 버튼
+
+방장
+
+- 시작 버튼
+
+유저
+
+- 준비 버튼
+
+### 인게임
+
+- 구상중
+
+## Extra
+
+- Notion
+- [Figma](https://www.figma.com/file/99F0HNcgFu5OQrcb8nZbKX/TopGun?node-id=0%3A1)
+- Gather
