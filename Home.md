@@ -6,6 +6,10 @@
 
 <img width="603" alt="image" src="https://user-images.githubusercontent.com/12953393/191226459-380ca744-61e8-4965-8e6b-059a81882d12.png">
 
+## 배경
+
+- undefined
+
 ## 역할 분담
 
 ### Client
