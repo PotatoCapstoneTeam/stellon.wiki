@@ -1,4 +1,4 @@
-# TopGun (가칭)
+# Stellon
 
 ## 개요
 
